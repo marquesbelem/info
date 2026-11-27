@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { ChevronLeft, ChevronRight, ExternalLink, Laptop, Play, X } from "lucide-react";
+import { ChevronLeft, ChevronRight, Code2, ExternalLink, Laptop, Play, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { FilterBar } from "./FilterBar";
 import { img, videoUrl, type Project } from "@/lib/data";
@@ -12,6 +12,7 @@ type Props = {
   allLabel: string;
   emptyLabel: string;
   moreInfo: string;
+  githubLabel: string;
   watchVideo: string;
   close: string;
 };
@@ -51,6 +52,7 @@ export function ProjectsGrid({
   allLabel,
   emptyLabel,
   moreInfo,
+  githubLabel,
   watchVideo,
   close,
 }: Props) {
@@ -150,6 +152,8 @@ export function ProjectsGrid({
         {list.map((p) => {
           const videos = getVideos(p);
           const hasVideos = videos.length > 0;
+          const projectLink = p.link?.trim();
+          const githubLink = p.github?.trim();
           return (
             <li
               key={p.title}
@@ -185,16 +189,26 @@ export function ProjectsGrid({
                     </li>
                   ))}
                 </ul>
-                {(p.link || hasVideos) && (
-                  <div className="mt-5 flex flex-wrap items-center gap-4">
-                    {p.link && (
+                {(projectLink || githubLink || hasVideos) && (
+                  <div className="mt-5 flex flex-wrap items-center gap-3">
+                    {projectLink && (
                       <a
-                        href={p.link}
+                        href={projectLink}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="inline-flex items-center gap-2 font-bold text-accent"
                       >
                         {moreInfo} <ExternalLink size={16} aria-hidden />
+                      </a>
+                    )}
+                    {githubLink && (
+                      <a
+                        href={githubLink}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 rounded-full border border-line bg-surface-2 px-4 py-1.5 text-sm font-bold text-accent transition hover:border-accent"
+                      >
+                        <Code2 size={15} aria-hidden /> {githubLabel}
                       </a>
                     )}
                     {hasVideos && (

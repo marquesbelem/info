@@ -178,6 +178,7 @@ export function HomeView({ lang }: { lang: Lang }) {
             allLabel={copy.all}
             emptyLabel={t.projects.empty}
             moreInfo={t.projects.more_info}
+            githubLabel={t.projects.github}
             watchVideo={t.projects.watch_video}
             close={t.modal.close}
           />

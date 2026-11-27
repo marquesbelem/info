@@ -11,6 +11,7 @@
       "Steam"
     ],
     "link": "https://store.steampowered.com/app/633080/Relic_Hunters_Legend/",
+    "github": null,
     "image": "assets/projects/relic.jpg",
     "videos": [],
     "category": "Multiplayer Online"
@@ -27,6 +28,7 @@
     ],
     "category": "Single Player",
     "link": "https://store.steampowered.com/app/3629580/Crislida/",
+    "github": null,
     "image": "assets/projects/crisalida.jpg",
     "videos": []
   },
@@ -43,6 +45,7 @@
     ],
     "category": "Mobile",
     "link": "https://board.fun/products/bloogs",
+    "github": null,
     "image": "assets/projects/savethebloogs.png",
     "videos": []
   },
@@ -57,6 +60,7 @@
     ],
     "category": "Single Player",
     "link": null,
+    "github": null,
     "image": null,
     "videos": []
   },
@@ -71,6 +75,7 @@
       "Otimização"
     ],
     "link": "https://www.profanemmo.com/?lang=pt",
+    "github": null,
     "image": "assets/projects/profane.jpg",
     "videos": [],
     "category": "Multiplayer Online"
@@ -87,6 +92,7 @@
     ],
     "category": "Mobile",
     "link": "https://www.youtube.com/watch?v=g2oTBVoAPpc",
+    "github": null,
     "image": "assets/projects/pingoal.png",
     "videos": []
   },
@@ -102,6 +108,7 @@
     ],
     "category": "Single Player",
     "link": "https://www.youtube.com/watch?v=yGJNx6NopdE",
+    "github": null,
     "image": "assets/projects/camera.png",
     "videos": []
   },
@@ -118,6 +125,7 @@
     ],
     "category": "Mobile",
     "link": "https://www.instagram.com/proacoins/",
+    "github": null,
     "image": "assets/projects/proacoins.png",
     "videos": []
   },
@@ -132,6 +140,7 @@
       "Refatoração de UI"
     ],
     "link": "https://www.instagram.com/tikabooksoficial/",
+    "github": null,
     "category": "Mobile",
     "image": "assets/projects/tikabooks.png",
     "videos": []
@@ -148,6 +157,7 @@
     ],
     "category": "Embarcados",
     "link": null,
+    "github": null,
     "image": null,
     "videos": []
   },
@@ -162,6 +172,7 @@
     ],
     "category": "Sistemas",
     "link": null,
+    "github": null,
     "image": null,
     "videos": []
   },
@@ -177,6 +188,7 @@
     ],
     "category": "Mobile",
     "link": "https://www.linkedin.com/posts/camila-marques-belem_ol%C3%A1-pessoal-uns-meses-atr%C3%A1s-o-bruno-nunes-activity-7241431276048568320-b_eI?utm_source=share&utm_medium=member_desktop&rcm=ACoAABnCsQMBvsU9iO1qJMP32wD2PFjbIKWJGZc",
+    "github": null,
     "image": "./assets/projects/manual-produtora.png",
     "videos": []
   },
@@ -188,6 +200,7 @@
       "Ativação"
     ],
     "link": "https://www.linkedin.com/posts/camila-marques-belem_recentemente-criei-um-pequeno-projeto-de-activity-7193810381490765825-37G6?utm_source=share&utm_medium=member_desktop&rcm=ACoAABnCsQMBvsU9iO1qJMP32wD2PFjbIKWJGZc",
+    "github": null,
     "category": "Mobile",
     "description": "Desenvolvimento sob medida de um software de roleta interativa para ativação de marca em evento promocional. <br><br>' Implementação completa na Unity de mecânicas de sorteio, efeitos visuais, sonorização e arquitetura de exibição para múltiplos monitores (tela de público e painel de configuração do operador).",
     "image": "assets/projects/roleta.png",
@@ -205,6 +218,7 @@
       "Vibe coding"
     ],
     "link": "",
+    "github": "https://github.com/marquesbelem/camis-game-dev-finance-app",
     "category": "Sistemas",
     "description": "Aplicação web full-stack de controle financeiro pessoal que combina rigor analítico e elementos de gamificação para engajar o usuário na disciplina orçamentária. <br><br> Conta com gestão de despesas fixas/recorrentes, parcelamentos, receitas extras, orçamentos por categoria, relatórios analíticos interativos e módulos complementares como gestão de despesas pet e obras/reformas.",
     "image": "assets/projects/lootfinance.png",

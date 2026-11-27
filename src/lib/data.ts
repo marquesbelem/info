@@ -27,6 +27,7 @@ export type Project = {
   description: string;
   tags: string[];
   link?: string | null;
+  github?: string | null;
   image?: string | null;
   videos?: ProjectVideo[] | null;
   video?: ProjectVideo[] | null;
