@@ -260,5 +260,32 @@
         "description": "Home renovation module with expense management, budget control, and spending tracking"
       }
     ]
+  },
+  {
+    "title": "🎮 Camis GameDev - AI Brand Identity & Gamification Skill",
+    "tags": [
+      "Skill",
+      "AI",
+      "Vibe Coding"
+    ],
+    "link": "https://marquesbelem.github.io/camis-game-dev-brand-identity-skill",
+    "github": "https://github.com/marquesbelem/camis-game-dev-brand-identity-skill",
+    "category": "Skills",
+    "description": "Camis GameDev's official Visual Identity, Design System and Strategic Gamification Engine skill for developing personal projects. The great difference of this skill is to combine the solidity and rigor of Real Software Engineering with the engaging power of Game Design, transforming common systems and applications into immersive, motivating experiences with high user retention.",
+    "image": "assets/projects/camis-game-dev-brand-identity-skill-short.png",
+    "videos": []
+  },
+  {
+    "title": "Dream Diary — CEC Scale",
+    "tags": [
+      "Next.js (App Router)",
+      "Vibe Coding"
+    ],
+    "link": "https://diariodossonhosumbanda.vercel.app/",
+    "github": "https://github.com/marquesbelem/camis-game-dev-diario-dos-sonhos",
+    "category": "Systems",
+    "description": "Mobile-first, free and non-profit web platform for structured dream recording and monitoring of the CEC Scale (Clarity, Emotion and Confirmation). Reference and Copyright: This platform is an independent, free and non-commercial initiative, inspired by the concepts of the book Sonhos e Mediunidade na Umbanda, by Rodrigo Queiroz. The system does not reproduce, edit or replace the original work",
+    "image": "assets/projects/camis-game-dev-diario-dos-sonhos-short.png",
+    "videos": []
   }
 ]

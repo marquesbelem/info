@@ -260,5 +260,32 @@
         "description": "Módulo dedicado para obras e reformas com gestão de despesas, controle de orçamento e acompanhamento de gastos"
       }
     ]
+  },
+  {
+    "title": "🎮 Camis GameDev - AI Brand Identity & Gamification Skill",
+    "tags": [
+      "Skill",
+      "AI",
+      "Vibe coding"
+    ],
+    "link": "https://marquesbelem.github.io/camis-game-dev-brand-identity-skill",
+    "github": "https://github.com/marquesbelem/camis-game-dev-brand-identity-skill",
+    "category": "Skills",
+    "description": "Skill oficial de Identidade Visual, Design System e Motor de Gamificação Estratégica da Camis GameDev para desenvolvimento de projetos pessoais. O grande diferencial desta skill é unir a solidez e rigor de Engenharia de Software Real com o poder de engajamento do Game Design, transformando sistemas e aplicações comuns em experiências imersivas, motivadoras e de alta retenção de usuários.",
+    "image": "assets/projects/camis-game-dev-brand-identity-skill-short.png",
+    "videos": []
+  },
+  {
+    "title": "Diário dos Sonhos — Escala CEC",
+    "tags": [
+      "Next.js (App Router)",
+      "Vibe coding"
+    ],
+    "link": "https://diariodossonhosumbanda.vercel.app/",
+    "github": "https://github.com/marquesbelem/camis-game-dev-diario-dos-sonhos",
+    "category": "Sistemas",
+    "description": "Plataforma web mobile-first, gratuita e sem fins lucrativos para registro estruturado de sonhos e acompanhamento da Escala CEC (Clareza, Emoção e Confirmação). Referência e Direitos Autorais: Esta plataforma é uma iniciativa independente, gratuita e não comercial, inspirada nos conceitos do livro Sonhos e Mediunidade na Umbanda, de Rodrigo Queiroz. O sistema não reproduz, edita nem substitui a obra original",
+    "image": "assets/projects/camis-game-dev-diario-dos-sonhos-short.png",
+    "videos": []
   }
 ]
