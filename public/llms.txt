@@ -1,0 +1,15 @@
+﻿# Camila Marques Belem
+
+> Portfolio de Camila Marques Belem, Engenheira de Software e Programadora de Jogos com 8+ anos de experiencia em C#, .NET e Unity. / Portfolio of Camila Marques Belem, Software Engineer and Game Programmer with 8+ years of experience in C#, .NET and Unity.
+
+## Paginas Principais
+- [Inicio (PT-BR)](https://cmbelem.vercel.app/): Perfil, projetos, eventos e stack.
+- [Camis Wiki (PT-BR)](https://cmbelem.vercel.app/wiki): Posts e anotacoes sobre C#, .NET, Unity, DevOps e Cloud AWS.
+- [Home (EN)](https://cmbelem.vercel.app/en): Profile, projects, events and stack.
+- [Camis Wiki (EN)](https://cmbelem.vercel.app/en/wiki): Short posts and notes about C#, .NET, Unity, DevOps and AWS Cloud.
+
+## Links Oficiais
+- LinkedIn: https://www.linkedin.com/in/camila-marques-belem/
+- GitHub: https://github.com/marquesbelem
+- YouTube: https://www.youtube.com/@CamisGameDev
+- Camis GameDev: https://camisgamedev.vercel.app/

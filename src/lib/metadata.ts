@@ -74,7 +74,8 @@ export function buildMetadata(lang: Lang, page: "home" | "wiki"): Metadata {
       },
     },
     verification: {
-      google: "TRPnYDXwc60dXaoEvm5IuE0pAudbSjeU1MXeNxnAH9Q",
+      google:
+        process.env.NEXT_PUBLIC_GSC_VERIFICATION ?? "TRPnYDXwc60dXaoEvm5IuE0pAudbSjeU1MXeNxnAH9Q",
     },
   };
 }

@@ -23,7 +23,7 @@
         "role": "Convidada",
         "link": "https://youtu.be/z4j7NMU_Nb8?si=6iVI9cBGIaNtGzBr",
         "category": "Podcast",
-        "image": "./assets/events/izocast.png",
+        "image": "./assets/events/izocast.webp",
         "description": "Bate-papo sobre início de carreira na área de games, desafios enfrentados e detalhes sobre projetos desenvolvidos."
     },
     {
@@ -49,7 +49,7 @@
         "role": "Palestrante",
         "link": "https://www.youtube.com/live/y-lWvahTpMw",
         "category": "Palestra",
-        "image": "./assets/events/webinar.png",
+        "image": "./assets/events/webinar.webp",
         "description": "Exploração sobre a importância do planejamento de código e lógica antes da implementação, focando em organização de processos, Pair Programming e a transição de carreira para o desenvolvimento de jogos."
     },
     {
@@ -67,7 +67,7 @@
         "role": "Palestrante",
         "link": "https://www.youtube.com/live/s-MKlsHtoRE?si=aBUkKS3sUg31wC6X",
         "category": "Palestra",
-        "image": "./assets/events/impactagamehour.png",
+        "image": "./assets/events/impactagamehour.webp",
         "description": "Discussão sobre os primeiros passos na carreira de games, superação de obstáculos no setor e compartilhamento de experiência como Game Programmer na INSANE."
     },
     {

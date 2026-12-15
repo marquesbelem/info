@@ -85,7 +85,7 @@ export function HomeView({ lang }: { lang: Lang }) {
         <section className="glow-bg dots relative overflow-hidden">
           <div className="absolute inset-0 -z-0" aria-hidden>
             <Image
-              src="/assets/camila_profile.jpg"
+              src="/assets/camila_profile.webp"
               alt=""
               fill
               priority

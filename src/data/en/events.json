@@ -23,7 +23,7 @@
         "role": "Guest",
         "link": "https://youtu.be/z4j7NMU_Nb8?si=6iVI9cBGIaNtGzBr",
         "category": "Podcast",
-        "image": "./assets/events/izocast.png",
+        "image": "./assets/events/izocast.webp",
         "description": "Chat about starting a career in games, challenges faced, and details about developed projects."
     },
     {
@@ -49,7 +49,7 @@
         "role": "Speaker",
         "link": "https://www.youtube.com/live/y-lWvahTpMw",
         "category": "Talk",
-        "image": "./assets/events/webinar.png",
+        "image": "./assets/events/webinar.webp",
         "description": "Exploring the importance of planning code and logic before implementation, focusing on process organization, Pair Programming, and career transition to game development."
     },
     {
@@ -67,7 +67,7 @@
         "role": "Speaker",
         "link": "https://www.youtube.com/live/s-MKlsHtoRE?si=aBUkKS3sUg31wC6X",
         "category": "Talk",
-        "image": "./assets/events/impactagamehour.png",
+        "image": "./assets/events/impactagamehour.webp",
         "description": "Discussion on the first steps in a games career, overcoming obstacles in the sector, and sharing experience as a Game Programmer at INSANE."
     },
     {

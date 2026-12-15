@@ -13,7 +13,7 @@ export function JsonLd({ lang, page }: { lang: Lang; page: "home" | "wiki" }) {
         "@id": personId,
         name: AUTHOR.name,
         url: absolute("/"),
-        image: absolute("/assets/camila_profile.jpg"),
+        image: absolute("/assets/camila_profile.webp"),
         jobTitle:
           lang === "pt"
             ? "Engenheira de Software e Programadora de Jogos"

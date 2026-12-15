@@ -4,6 +4,7 @@ import type { Viewport } from "next";
 import type { ReactNode } from "react";
 import { ui, type Lang } from "@/lib/site";
 import { Analytics } from "@vercel/analytics/react";
+import { ConsentAnalytics } from "./Analytics";
 
 const bungee = Bungee({
   weight: "400",
@@ -46,6 +47,7 @@ export function RootShell({ lang, children }: { lang: Lang; children: ReactNode 
         </a>
         {children}
         <Analytics />
+        <ConsentAnalytics lang={lang} />
       </body>
     </html>
   );

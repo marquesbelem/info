@@ -46,7 +46,7 @@
     "category": "Mobile",
     "link": "https://board.fun/products/bloogs",
     "github": null,
-    "image": "assets/projects/savethebloogs.png",
+    "image": "assets/projects/savethebloogs.webp",
     "videos": []
   },
   {
@@ -76,7 +76,7 @@
     ],
     "link": "https://www.profanemmo.com/?lang=pt",
     "github": null,
-    "image": "assets/projects/profane.jpg",
+    "image": "assets/projects/profane.webp",
     "videos": [],
     "category": "Multiplayer Online"
   },
@@ -93,7 +93,7 @@
     "category": "Mobile",
     "link": "https://www.youtube.com/watch?v=g2oTBVoAPpc",
     "github": null,
-    "image": "assets/projects/pingoal.png",
+    "image": "assets/projects/pingoal.webp",
     "videos": []
   },
   {
@@ -109,7 +109,7 @@
     "category": "Single Player",
     "link": "https://www.youtube.com/watch?v=yGJNx6NopdE",
     "github": null,
-    "image": "assets/projects/camera.png",
+    "image": "assets/projects/camera.webp",
     "videos": []
   },
   {
@@ -142,7 +142,7 @@
     "link": "https://www.instagram.com/tikabooksoficial/",
     "github": null,
     "category": "Mobile",
-    "image": "assets/projects/tikabooks.png",
+    "image": "assets/projects/tikabooks.webp",
     "videos": []
   },
   {
@@ -221,7 +221,7 @@
     "github": "https://github.com/marquesbelem/camis-game-dev-finance-app",
     "category": "Systems",
     "description": "Full-stack personal financial management web application that combines analytical rigor and gamification elements to engage users in budget discipline. <br><br> Features fixed/recurring expense management, installments, extra income, category budgets, interactive analytical reports, and complementary modules such as pet expense tracking and home renovation management.",
-    "image": "assets/projects/lootfinance.png",
+    "image": "assets/projects/lootfinance.webp",
     "videos": [
       {
         "src": "assets/videos/lootfinance/01.mp4",
@@ -272,7 +272,7 @@
     "github": "https://github.com/marquesbelem/camis-game-dev-brand-identity-skill",
     "category": "Skills",
     "description": "Camis GameDev's official Visual Identity, Design System and Strategic Gamification Engine skill for developing personal projects. The great difference of this skill is to combine the solidity and rigor of Real Software Engineering with the engaging power of Game Design, transforming common systems and applications into immersive, motivating experiences with high user retention.",
-    "image": "assets/projects/camis-game-dev-brand-identity-skill-short.png",
+    "image": "assets/projects/camis-game-dev-brand-identity-skill-short.webp",
     "videos": []
   },
   {
@@ -285,7 +285,7 @@
     "github": "https://github.com/marquesbelem/camis-game-dev-diario-dos-sonhos",
     "category": "Systems",
     "description": "Mobile-first, free and non-profit web platform for structured dream recording and monitoring of the CEC Scale (Clarity, Emotion and Confirmation). Reference and Copyright: This platform is an independent, free and non-commercial initiative, inspired by the concepts of the book Sonhos e Mediunidade na Umbanda, by Rodrigo Queiroz. The system does not reproduce, edit or replace the original work",
-    "image": "assets/projects/camis-game-dev-diario-dos-sonhos-short.png",
+    "image": "assets/projects/camis-game-dev-diario-dos-sonhos-short.webp",
     "videos": []
   }
 ]
