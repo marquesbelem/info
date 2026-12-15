@@ -4,7 +4,7 @@ import { ThemeToggle } from "./ThemeToggle";
 import { AUTHOR, paths, ui, type Lang } from "@/lib/site";
 import type { Translation } from "@/lib/data";
 
-type Props = { lang: Lang; t: Translation; current: "home" | "wiki" };
+type Props = { lang: Lang; t: Translation; current: "home" | "wiki" | "privacy" };
 
 export function Header({ lang, t, current }: Props) {
   const home = paths.home(lang);
@@ -17,7 +17,12 @@ export function Header({ lang, t, current }: Props) {
     { href: paths.wiki(lang), label: t.nav.wiki, active: current === "wiki" },
   ];
   const otherLang: Lang = lang === "pt" ? "en" : "pt";
-  const switchHref = current === "wiki" ? paths.wiki(otherLang) : paths.home(otherLang);
+  const switchHref =
+    current === "wiki"
+      ? paths.wiki(otherLang)
+      : current === "privacy"
+        ? paths.privacy(otherLang)
+        : paths.home(otherLang);
   const copy = ui[lang];
 
   return (

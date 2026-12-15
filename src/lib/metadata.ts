@@ -79,3 +79,30 @@ export function buildMetadata(lang: Lang, page: "home" | "wiki"): Metadata {
     },
   };
 }
+
+
+export function privacyMetadata(lang: Lang): Metadata {
+  const pt = lang === "pt";
+  const title = pt
+    ? "Política de Privacidade | Camila Marques Belem"
+    : "Privacy Policy | Camila Marques Belem";
+  const description = pt
+    ? "Como este site trata dados pessoais, cookies e analytics, conforme a LGPD."
+    : "How this site handles personal data, cookies and analytics.";
+  const canonical = absolute(paths.privacy(lang));
+  return {
+    metadataBase: new URL(absolute("/")),
+    title,
+    description,
+    alternates: {
+      canonical,
+      languages: {
+        "pt-BR": absolute(paths.privacy("pt")),
+        en: absolute(paths.privacy("en")),
+        "x-default": absolute(paths.privacy("pt")),
+      },
+    },
+    openGraph: { type: "website", url: canonical, title, description, locale: ui[lang].locale },
+    robots: { index: true, follow: true },
+  };
+}

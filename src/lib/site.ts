@@ -20,6 +20,7 @@ export const AUTHOR = {
 export const paths = {
   home: (lang: Lang) => (lang === "pt" ? "/" : "/en"),
   wiki: (lang: Lang) => (lang === "pt" ? "/wiki" : "/en/wiki"),
+  privacy: (lang: Lang) => (lang === "pt" ? "/privacidade" : "/en/privacy"),
 };
 
 export const absolute = (path: string) =>

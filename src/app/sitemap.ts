@@ -22,5 +22,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
     entry("wiki", 0.8),
     { url: absolute(paths.home("en")), lastModified: now, priority: 0.9 },
     { url: absolute(paths.wiki("en")), lastModified: now, priority: 0.7 },
+    {
+      url: absolute(paths.privacy("pt")),
+      lastModified: now,
+      priority: 0.3,
+      alternates: {
+        languages: {
+          "pt-BR": absolute(paths.privacy("pt")),
+          en: absolute(paths.privacy("en")),
+        },
+      },
+    },
+    { url: absolute(paths.privacy("en")), lastModified: now, priority: 0.3 },
   ];
 }

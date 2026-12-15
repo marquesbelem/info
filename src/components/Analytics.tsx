@@ -3,7 +3,8 @@
 import Script from "next/script";
 import { useEffect, useState } from "react";
 import { GoogleAnalytics } from "@next/third-parties/google";
-import type { Lang } from "@/lib/site";
+import Link from "next/link";
+import { paths, type Lang } from "@/lib/site";
 
 const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
 const KEY = "lgpd_consent";
@@ -15,11 +16,13 @@ const copy = {
     text: "Uso cookies de analytics para entender o uso do site.",
     accept: "Aceitar",
     essential: "Apenas essenciais",
+    policy: "Privacidade",
   },
   en: {
     text: "I use analytics cookies to understand site usage.",
     accept: "Accept",
     essential: "Essential only",
+    policy: "Privacy",
   },
 } as const;
 
@@ -67,7 +70,12 @@ export function ConsentAnalytics({ lang }: { lang: Lang }) {
           aria-label="Cookies"
           className="fixed bottom-4 right-4 z-50 max-w-xs rounded-xl border border-line bg-surface p-4 text-sm shadow-lg"
         >
-          <p className="mb-3">{t.text}</p>
+          <p className="mb-3">
+            {t.text}{" "}
+            <Link href={paths.privacy(lang)} className="underline">
+              {t.policy}
+            </Link>
+          </p>
           <div className="flex gap-2">
             <button
               type="button"
