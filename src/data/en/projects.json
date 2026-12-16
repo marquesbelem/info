@@ -302,5 +302,19 @@
     "description": "Mobile-first web app in Next.js for developers to turn any public GitHub or GitLab repository into two LinkedIn publishing options (Short and Full) with configured SEO — 100% deterministic and no API keys or external AI models.",
     "image": "assets/projects/camis-game-dev-build-post-short.jpeg",
     "videos": []
+  },
+  {
+    "title": "AI Arena VS — Master AI Models",
+    "tags": [
+      "Next.js (App Router)",
+      "Vibe Coding",
+      "TypeScript"
+    ],
+    "link": "https://ai-arena-vs.vercel.app/",
+    "github": "https://github.com/marquesbelem/camis-game-dev-learn-models-ia",
+    "category": "Systems",
+    "description": "A mobile-first, free and gamified web application for developers to learn in an intuitive, visual and dynamic way for what purpose to use each AI model (Claude vs. Gemini & Google Antigravity) in software development, in addition to mastering the essential concepts of modern AI Engineering.",
+    "image": "",
+    "videos": []
   }
 ]
