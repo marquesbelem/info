@@ -4,6 +4,7 @@ import Image from "next/image";
 import { ChevronLeft, ChevronRight, Code2, ExternalLink, Laptop, Play, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { FilterBar } from "./FilterBar";
+import { useCategoryParam } from "./useCategoryParam";
 import { img, videoUrl, type Project } from "@/lib/data";
 
 type Props = {
@@ -56,7 +57,7 @@ export function ProjectsGrid({
   watchVideo,
   close,
 }: Props) {
-  const [cat, setCat] = useState(allLabel);
+  const [cat, setCat] = useCategoryParam("projects", categories, allLabel, "projects");
   const [active, setActive] = useState<Project | null>(null);
   const [videoIdx, setVideoIdx] = useState(0);
   const dialogRef = useRef<HTMLDialogElement>(null);
