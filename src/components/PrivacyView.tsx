@@ -6,7 +6,7 @@ import { AUTHOR, type Lang } from "@/lib/site";
 const content = {
   pt: {
     title: "Política de Privacidade",
-    updated: "Última atualização: 15/12/2026",
+    updated: "Última atualização: 16/12/2026",
     sections: [
       {
         h: "Quem é responsável",
@@ -20,6 +20,7 @@ const content = {
         h: "Analytics",
         list: [
           "Vercel Analytics: mede visitas de forma agregada, sem cookies de rastreamento.",
+          "Vercel Speed Insights: mede desempenho de carregamento (Core Web Vitals) de forma agregada, sem cookies de rastreamento.",
           "Google Analytics 4 (quando ativado): mede páginas visitadas, dispositivo e origem do acesso. Só funciona se você clicar em “Aceitar” no aviso de cookies.",
         ],
       },
@@ -48,7 +49,7 @@ const content = {
   },
   en: {
     title: "Privacy Policy",
-    updated: "Last updated: 2026-12-15",
+    updated: "Last updated: 2026-12-16",
     sections: [
       {
         h: "Who is responsible",
@@ -62,6 +63,7 @@ const content = {
         h: "Analytics",
         list: [
           "Vercel Analytics: measures visits in aggregate, without tracking cookies.",
+          "Vercel Speed Insights: measures page load performance (Core Web Vitals) in aggregate, without tracking cookies.",
           "Google Analytics 4 (when enabled): measures pages visited, device and traffic source. It only runs if you click “Accept” on the cookie notice.",
         ],
       },

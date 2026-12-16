@@ -3,7 +3,8 @@ import { Bungee, Raleway } from "next/font/google";
 import type { Viewport } from "next";
 import type { ReactNode } from "react";
 import { ui, type Lang } from "@/lib/site";
-import { Analytics } from "@vercel/analytics/react";
+import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import { ConsentAnalytics } from "./Analytics";
 
 const bungee = Bungee({
@@ -47,6 +48,7 @@ export function RootShell({ lang, children }: { lang: Lang; children: ReactNode 
         </a>
         {children}
         <Analytics />
+        <SpeedInsights />
         <ConsentAnalytics lang={lang} />
       </body>
     </html>
