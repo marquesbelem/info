@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { CalendarDays, ExternalLink } from "lucide-react";
-import { useState } from "react";
+import { useCategoryParam } from "./useCategoryParam";
 import { FilterBar } from "./FilterBar";
 import { img, type EventItem } from "@/lib/data";
 
@@ -15,7 +15,7 @@ type Props = {
 };
 
 export function EventsGrid({ events, categories, allLabel, emptyLabel, moreDetails }: Props) {
-  const [cat, setCat] = useState(allLabel);
+  const [cat, setCat] = useCategoryParam("events", categories, allLabel, "events");
   const list = cat === allLabel ? events : events.filter((e) => e.category === cat);
 
   return (
