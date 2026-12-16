@@ -279,13 +279,28 @@
     "title": "Diário dos Sonhos — Escala CEC",
     "tags": [
       "Next.js (App Router)",
-      "Vibe coding"
+      "Vibe coding",
+      "TypeScript"
     ],
     "link": "https://diariodossonhosumbanda.vercel.app/",
     "github": "https://github.com/marquesbelem/camis-game-dev-diario-dos-sonhos",
     "category": "Sistemas",
     "description": "Plataforma web mobile-first, gratuita e sem fins lucrativos para registro estruturado de sonhos e acompanhamento da Escala CEC (Clareza, Emoção e Confirmação). Referência e Direitos Autorais: Esta plataforma é uma iniciativa independente, gratuita e não comercial, inspirada nos conceitos do livro Sonhos e Mediunidade na Umbanda, de Rodrigo Queiroz. O sistema não reproduz, edita nem substitui a obra original",
     "image": "assets/projects/camis-game-dev-diario-dos-sonhos-short.webp",
+    "videos": []
+  },
+  {
+    "title": "RepoPost - Do Repositório para o LinkedIn",
+    "tags": [
+      "Next.js (App Router)",
+      "Vibe coding",
+      "TypeScript"
+    ],
+    "link": "https://repo-post.vercel.app",
+    "github": "https://github.com/marquesbelem/camis-game-dev-build-post",
+    "category": "Sistemas",
+    "description": "Aplicação web mobile-first em Next.js para desenvolvedores transformarem qualquer repositório público do GitHub ou GitLab em duas opções de publicação para o LinkedIn (Curta e Completa) com SEO configurado — 100% determinística e sem chaves de API ou modelos de IA externos.",
+    "image": "assets/projects/camis-game-dev-build-post-short.jpeg",
     "videos": []
   }
 ]
