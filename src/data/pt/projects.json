@@ -302,5 +302,19 @@
     "description": "Aplicação web mobile-first em Next.js para desenvolvedores transformarem qualquer repositório público do GitHub ou GitLab em duas opções de publicação para o LinkedIn (Curta e Completa) com SEO configurado — 100% determinística e sem chaves de API ou modelos de IA externos.",
     "image": "assets/projects/camis-game-dev-build-post-short.jpeg",
     "videos": []
+  },
+  {
+    "title": "AI Arena VS — Domine Modelos de IA",
+    "tags": [
+      "Next.js (App Router)",
+      "Vibe coding",
+      "TypeScript"
+    ],
+    "link": "https://ai-arena-vs.vercel.app/",
+    "github": "https://github.com/marquesbelem/camis-game-dev-learn-models-ia",
+    "category": "Sistemas",
+    "description": "Uma aplicação web mobile-first, gratuita e gamificada para desenvolvedores(as) aprenderem de forma intuitiva, visual e dinâmica para qual finalidade usar cada modelo de IA (Claude vs. Gemini & Google Antigravity) no desenvolvimento de software, além de dominar os conceitos essenciais da Engenharia de IA moderna.",
+    "image": "",
+    "videos": []
   }
 ]
